@@ -80,6 +80,13 @@ my_vector = [
 <br/><b>2.6 All comments must begin with first letter capitalized</b> 
 <br/><b>2.7 All comments must be written in English</b> 
 
+_Wrong Example:_
+```python
+# Loop to iterate in the range of table
+  for x in range(0, 3):
+#Imprimindo a interação
+    print(x)
+```
 _Right Example:_
 
 ```python
@@ -91,16 +98,18 @@ _Right Example:_
 
     print(x)
 ```
-_Wrong Example:_
-```python
-# Loop to iterate in the range of table
-  for x in range(0, 3):
-#Imprimindo a interação
-    print(x)
-```
 <br/><b>2.8 Multiple line comments must be writed with """ (space) (comment) (space) """ at the end</b> 
 <br/><b>2.9 Lines bellow the first one must be allign with the line above</b>
 
+_Wrong Example:_ 
+```python
+# Loop to iterate in the range of table bla bla bla bla bla bla 
+# Bla bla bla bla bla bla bla 
+for x in range(0, 3):
+
+#Printing the iterator
+print(x)
+```
 _Right Example:_ 
 ```python
 
@@ -112,15 +121,6 @@ for x in range(0, 3):
       # Printing the iterator iterator iterator iterator 
 
       print(x)
-```
-_Wrong Example:_ 
-```python
-# Loop to iterate in the range of table bla bla bla bla bla bla 
-# Bla bla bla bla bla bla bla 
-for x in range(0, 3):
-
-#Printing the iterator
-print(x)
 ```
 ## Organizing control structures
 
