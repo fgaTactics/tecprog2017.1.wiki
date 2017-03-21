@@ -82,7 +82,7 @@ my_vector = [
 
 _Right Example:_
 
-```
+```python
   # Loop to iterate in the range of table
 
   for x in range(0,3):
@@ -92,7 +92,7 @@ _Right Example:_
     print(x)
 ```
 _Wrong Example:_
-```
+```python
 # Loop to iterate in the range of table
   for x in range(0, 3):
 #Printing the iterator
@@ -102,7 +102,7 @@ _Wrong Example:_
 <br/><b>2.9</b> Lines bellow the first one must be allign with the line above 
 
 _Right Example:_ 
-```
+```python
 
 """ Loop to iterate in the range of table 
       of students """
@@ -114,7 +114,7 @@ for x in range(0, 3):
       print(x)
 ```
 _Wrong Example:_ 
-```
+```python
 # Loop to iterate in the range of table bla bla bla bla bla bla 
 # Bla bla bla bla bla bla bla 
 for x in range(0, 3):
