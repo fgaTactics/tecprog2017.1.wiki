@@ -1,29 +1,74 @@
-## Identation
+# Introduction
+The style sheet is entirely based on PEP 8, which is a Python conventions document. Furthermore, we are using the Wing Python IDE, which checks the code to make sure that it is following the PEP 8 standards.
 
-* Use tab instead of 4 spaces.
-* Do not use ; when ending sentences
+# Code Layout
+## 1. Identation
+
+**1.1.** Use 4 spaces per indentation level.
 
 _Wrong Example:_
 
-foo = long_function_ne(var_one, var_two, var_three, var_four);
+```python
+if (iterator > constant)
+  do_something()
+```
 
 _Right Example:_
 
-foo = long_function_ne(var_one, var_two, var_three, var_four)
+```python
+if (iterator > constant)
+    do_something()  
+```
 
-* Align operands with delimiter's opening.
+**1.2.** Align operands with delimiter's opening.
+
+_Wrong Examples:_
+
+```python
+# Arguments on first line forbidden when not using vertical alignment.
+foo = long_function_name(var_one, var_two,
+    var_three, var_four)
+```
+
+```python
+# Further indentation required as indentation is not distinguishable.
+def long_function_name(
+    var_one, var_two, var_three,
+    var_four):
+    print(var_one)
+```
+
+_Right Examples:_
+```python
+# Aligned with opening delimiter.
+foo = long_function_name(var_one, var_two,
+                         var_three, var_four)
+
+# More indentation included to distinguish this from the rest.
+def long_function_name(
+        var_one, var_two, var_three,
+        var_four):
+    print(var_one)
+```
+**1.3.** Closing brace/bracket/parenthesis may be lined up under the first character of the line that starts the multi-line construct.
 
 _Wrong Example:_
 
-income = (gross_wages + taxable_interest + (dividends - qualified_dividends) 
-	          			  - ira_deduction - student_loan_interest)
+```python
+my_vector = [
+    1, 2, 3,
+    4, 5, 6,
+    7, 8, 9]
+```
 
-_Right Example:_ Delimiter (
-
-income = (gross_wages + taxable_interest + (dividends - qualified_dividends) 
-              - ira_deduction - student_loan_interest)
-
-
+_Right Example:_
+```python
+my_vector = [
+    1, 2, 3,
+    4, 5, 6,
+    7, 8, 9
+]
+```
 ## Organizing control structures
 
 *  Use '(' in paraghaphs decision structures
