@@ -76,7 +76,7 @@ my_vector = [
 <br/><b>2.2 All comments must have a blank line above before begins</b>
 <br/><b>2.3 Comments must have a maximum of 75 characters per line</b>
 <br/><b>2.4 Single line comments must be written with # (space) (comment)</b> 
-<br/><b>2.5All comments must be idented with the code</b>
+<br/><b>2.5 All comments must be idented with the code</b>
 <br/><b>2.6 All comments must begin with first letter capitalized</b> 
 <br/><b>2.7 All comments must be written in English</b> 
 
