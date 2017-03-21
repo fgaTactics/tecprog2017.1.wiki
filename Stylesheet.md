@@ -119,7 +119,7 @@ _Wrong Example:_
             # Bla bla bla bla bla bla bla 
             for x in range(0, 3):
 
-             #Printing the iterator iterator iterator iterator iterator iterator iterator iterator 
+             #Printing the iterator
               print(x)
 ```
 ## Organizing control structures
