@@ -95,7 +95,7 @@ _Wrong Example:_
 ```python
 # Loop to iterate in the range of table
   for x in range(0, 3):
-#Printing the iterator
+#Imprimindo a interação
     print(x)
 ```
 <br/><b>2.8 Multiple line comments must be writed with """ (space) (comment) (space) """ at the end</b> 
