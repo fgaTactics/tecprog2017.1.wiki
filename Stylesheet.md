@@ -332,48 +332,48 @@ else:
     do_that( )
 ```
 
-## Routines
+## 5. Routines
 
-* Use blank lines to separate parts of the routine.
+<br/><b>5.1 Use blank lines to separate parts of the routine.</b>
 
-<br/><b>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Right example: </b> <br/> 
-
+_Right example:_ 
+```python
 def showAccount(accountNumber):
 
-	....
-
-#blank line here
+    print(accountNumber)
 
 def retrieveAccount(accountNumber):
 
-	....
+    findNumber()
 
-<br/><b>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Wrong example: </b> <br/> 
+```
+_Wrong example:_
+ 
+```python
 
 def showAccount(accountNumber):
-
-	....
-
-#this is not a blank line
-
+    print(accountNumber)
 def retrieveAccount(accountNumber):
+    findNumber()
 
-       ....
+```
+<br/><b>5.1 Use standart identation on the parameters of the routine
 
-* Use standart identation on the parameters of the routine
-
-<br/><b>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Right example: </b> <br/> 
+_Right example:_ 
+```python
 
 def setBalance (
-	<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;id ,
-	<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;balance,
-	<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;date,
-	<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;user
-<br/>):
+    id ,
+    balance,
+    date,
+    user
+):
 
-<br/><b>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Wrong example: </b> <br/> 
+```
+_Wrong example:_
 
-def setBalance (id, balance, date,
-	user):
+```python
 
-        ....
+def setBalance (id, balance, date, user):
+
+```
