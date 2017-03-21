@@ -201,7 +201,7 @@ for x in range(0, 3):
 
       print(x)
 ```
-## 3.Organizing control structures
+## 3. Organizing control structures
 
 <br/><b>3.1 Use '(' in paraghaphs decision structures </b>
 
@@ -244,88 +244,93 @@ people = People(name,age) <br />
 print(people.getName()) <br />
 print(people.getAge()) <br />
 ```
-## Indentation of control structures
+## 4. Indentation of control structures
 
-* When a structure is subordinated to another, it should be indented under that structure.
+<br/><b>4.1 When a structure is subordinated to another, it should be indented under that structure.</b>
 
 _Right Example:_
 
-    if (var_1 > 100): 
-        do_this( )
-    else:
-        do_that( )
+```python
 
+if (var_1 > 100): 
+    do_this( )
+else:
+    do_that( )
+
+```
 _Wrong Example:_
 
-    if (var_1 > 100): 
-        do_this( )
-        else:
-        do_that( )
+```python
 
+if (var_1 > 100): 
+    do_this( )
+    else:
+    do_that( )
 
+```
 (Wrong because the _else_ instruction is indented under the _for_ instruction, but is not subordinated to it)
 
-* Blank lines between “paragraphs”
+<br/><b>4.2 Blank lines between “paragraphs” </b>
 
 You should group related statements as in a paragraph of a text. Also, separate them from the other instructions with blank lines.
 
 _Right Example:_
+```python
+var_1 = 0
+var_2 = 2 ** 5
+result = var_1 + var_2
 
-    var_1 = 0
-    var_2 = 2 ** 5
-    result = var_1 + var_2
-
-    string_1 = “Hello ”
-    string_2 = “World!”
-    phrase = string + string2
-
+string_1 = “Hello ”
+string_2 = “World!”
+phrase = string + string2
+```
 _Wrong Example 1:_
-
-    var_1 = 0
-    var_2 = 2 ** 5
-    result = var_1 + var_2
-    string_1 = “Hello ”
-    string_2 = “World!”
-    phrase = string + string2
-
+```python
+var_1 = 0
+var_2 = 2 ** 5
+result = var_1 + var_2
+string_1 = “Hello ”
+string_2 = “World!”
+phrase = string + string2
+```
 _Wrong Example 2:_
-
-    var_1 = 0
-    string_1 = “Hello ”
-    string_2 = “World!”
-    var_2 = 2 ** 5
-    phrase = string + string2
-    result = var_1 + var_2
-
-* Complicated expressions
+```python
+var_1 = 0
+string_1 = “Hello ”
+string_2 = “World!”
+var_2 = 2 ** 5
+phrase = string + string2
+result = var_1 + var_2
+```
+<br/><b>4.3 Complicated expressions</b>
 
 In overly complicated instructions you should write each condition in a line, aligned with the condition's open character.
 
 _Right Example:_
-
-    if (((var_1 > var_2) && (var_1 > var_3)) ||
-   	   ((var_1 > 1) && (var_2 < 10)) ||
-       (var_3 = 0)):
-        do_this( )
-    else:
-        do_that( )
-
-_Wrong Example 1:_
-
-	if (((var_1 > var_2) && (var_1 > var_3)) ||
-   	((var_1 > 1) && (var_2 < 10)) || 
+```python
+if (((var_1 > var_2) && (var_1 > var_3)) ||
+   ((var_1 > 1) && (var_2 < 10)) || 
     (var_3 = 0)):
         do_this( )
-    else:
-        do_that( )
-
-_Wrong Example 2:_
-
-	if (((var_1 > var_2) && (var_1 > var_3)) || ((var_1 > 1) && (var_2 < 10)) || (var_3 = 0)):
+else:
+   do_that( )
+```
+_Wrong Example 1:_
+```python
+if (((var_1 > var_2) && (var_1 > var_3)) ||
+    ((var_1 > 1) && (var_2 < 10)) || 
+     (var_3 = 0)):
         do_this( )
     else:
         do_that( )
-
+```
+_Wrong Example 2:_
+```python
+if (((var_1 > var_2) && (var_1 > var_3)) || ((var_1 > 1) && (var_2 < 10)) || (var_3 = 0)):
+    do_this( )
+else:
+    do_that( )
+```
 
 ## Routines
 
