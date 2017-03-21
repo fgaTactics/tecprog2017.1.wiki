@@ -1,10 +1,11 @@
 # Introduction
 The style sheet is entirely based on PEP 8, which is a Python conventions document. Furthermore, we are using the Wing Python IDE, which checks the code to make sure that it is following the PEP 8 standards.
 
-# Code Layout
-## 1. Identation
+# 1. Code Layout
 
-**1.1. Use 4 spaces per indentation level.**
+## 1.1. Identation
+
+**1.1.1. Use 4 spaces per indentation level.**
 
 _Wrong Example:_
 
@@ -19,8 +20,20 @@ _Right Example:_
 if (iterator > constant)
     do_something()  
 ```
+**1.1.2. Lines are limited to a maximum of 79 characters**
 
-**1.2. Align operands with delimiter's opening.**
+_Wrong Example:_
+```python
+total = ((number_of_items * base_price) + (taxes * dollar_quotation) - (sub_total - commercial_discount))  
+```
+
+_Right Example:_
+```python
+total = ((number_of_items * base_price) + (taxes * dollar_quotation)
+         - (sub_total - commercial_discount))  
+```
+
+**1.1.3. Align operands with delimiter's opening.**
 
 _Wrong Examples:_
 
@@ -50,7 +63,7 @@ def long_function_name(
         var_four):
     print(var_one)
 ```
-**1.3. Closing brace/bracket/parenthesis may be lined up under the first character of the line that starts the multi-line construct.**
+**1.1.4. Closing brace/bracket/parenthesis may be lined up under the first character of the line that starts the multi-line construct.**
 
 _Wrong Example:_
 
@@ -69,7 +82,73 @@ my_vector = [
     7, 8, 9
 ]
 ```
-## 2. Comments Structure
+
+**1.1.5. A line should break before a binary operator**
+
+_Wrong Example:_
+```python
+income = (gross_wages +
+          taxable_interest +
+          (dividends - qualified_dividends) -
+          ira_deduction -
+          student_loan_interest)
+```
+
+_Right Example:_
+```python
+income = (gross_wages
+          + taxable_interest
+          + (dividends - qualified_dividends)
+          - ira_deduction
+          - student_loan_interest)
+```
+## 1.2. Blank Lines
+
+**1.2.1. Surround top-level function and class definitions with two blank lines.**
+
+**1.2.2. Method definitions inside a class are surrounded by a single blank line.**
+
+**1.2.3. Blank lines may be used to separate groups of related functions. Blank lines may be omitted between a bunch of related one-liners.**
+
+_Wrong Example:_
+```python
+var_1 = 0
+var_2 = 2 ** 5
+result = var_1 + var_2
+string_1 = “Hello ”
+string_2 = “World!”
+phrase = string + string2
+```
+
+_Right Example:_
+```python
+var_1 = 0
+var_2 = 2 ** 5
+result = var_1 + var_2
+
+string_1 = “Hello ”
+string_2 = “World!”
+phrase = string + string2
+```
+
+## 1.3. Imports
+**1.3.1. Imports should be on separate lines**
+
+_Wrong Example:_
+```python
+import sys, os
+```
+
+_Right Example:_
+```python
+import os
+import sys
+```
+
+**1.3.2. Imports are always put at the top of the file, just after any module comments and docstrings, and before module globals and constants.**
+
+
+# 2. Comments Structure
 
 
 <br/><b>2.1 Comments should be complete sentences.</b>
