@@ -72,13 +72,13 @@ my_vector = [
 ## 2. Comments Structure
 
 
-<br/><b>2.1</b> Comments should be complete sentences.
-<br/><b>2.2</b> All comments must have a blank line above before begins 
-<br/><b>2.3</b> Comments must have a maximum of 75 characters per line 
-<br/><b>2.4</b> Single line comments must be written with # (space) (comment) 
-<br/><b>2.5</b> All comments must be idented with the code 
-<br/><b>2.6</b> All comments must begin with first letter capitalized 
-<br/><b>2.7</b> All comments must be written in English 
+<br/><b>2.1 Comments should be complete sentences.</b>
+<br/><b>2.2 All comments must have a blank line above before begins</b>
+<br/><b>2.3 Comments must have a maximum of 75 characters per line</b>
+<br/><b>2.4 Single line comments must be written with # (space) (comment)</b> 
+<br/><b>2.5All comments must be idented with the code</b>
+<br/><b>2.6 All comments must begin with first letter capitalized</b> 
+<br/><b>2.7 All comments must be written in English</b> 
 
 _Right Example:_
 
@@ -98,8 +98,8 @@ _Wrong Example:_
 #Printing the iterator
     print(x)
 ```
-<br/><b>2.8</b> Multiple line comments must be writed with """ (space) (comment) (space) """ at the end 
-<br/><b>2.9</b> Lines bellow the first one must be allign with the line above 
+<br/><b>2.8 Multiple line comments must be writed with """ (space) (comment) (space) """ at the end</b> 
+<br/><b>2.9 Lines bellow the first one must be allign with the line above</b>
 
 _Right Example:_ 
 ```python
