@@ -69,6 +69,59 @@ my_vector = [
     7, 8, 9
 ]
 ```
+## 2. Comments Structure
+
+
+<br/><b>2.1</b> Comments should be complete sentences.
+<br/><b>2.2</b> All comments must have a blank line above before begins 
+<br/><b>2.3</b> Comments must have a maximum of 75 characters per line 
+<br/><b>2.4</b> Single line comments must be written with # (space) (comment) 
+<br/><b>2.5</b> All comments must be idented with the code 
+<br/><b>2.6</b> All comments must begin with first letter capitalized 
+<br/><b>2.7</b> All comments must be written in English 
+
+_Right Example:_
+
+```
+  # Loop to iterate in the range of table
+
+  for x in range(0,3):
+
+  # Printing the iterator
+
+    print(x)
+```
+_Wrong Example:_
+```
+# Loop to iterate in the range of table
+  for x in range(0, 3):
+#Printing the iterator
+    print(x)
+```
+<br/><b>2.8</b> Multiple line comments must be writed with """ (space) (comment) (space) """ at the end 
+<br/><b>2.9</b> Lines bellow the first one must be allign with the line above 
+
+_Right Example:_ 
+```
+
+            """ Loop to iterate in the range of table 
+                  of students """
+                   
+            for x in range(0, 3):
+
+                  # Printing the iterator iterator iterator iterator 
+
+                  print(x)
+```
+_Wrong Example:_ 
+```
+            # Loop to iterate in the range of table bla bla bla bla bla bla 
+            # Bla bla bla bla bla bla bla 
+            for x in range(0, 3):
+
+             #Printing the iterator iterator iterator iterator iterator iterator iterator iterator 
+              print(x)
+```
 ## Organizing control structures
 
 *  Use '(' in paraghaphs decision structures
@@ -193,40 +246,6 @@ _Wrong Example 2:_
     else:
         do_that( )
 
-## Comments Structure
-* All comments must have a blank line above before begins <br/>
-* Comments must have a maximum of 75 characters per line <br/>
-* Single line comments must be written with # (space) (comment) <br/>
-* All comments must be idented with the code <br/>
-* All comments must begin with first letter capitalized <br/>
-* All comments must be written in English <br/>
-
-<br/><b>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Right Example:</b> <br/>
-<br/>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp;`# Loop to iterate in the range of table`
-<br/>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; `for x in range(0, 3):`<br/>
- <br/>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `# Printing the iterator iterator iterator iterator iterator iterator iterator`
-<br/>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `print(x)`<br/>
-<br/><b> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Wrong Example:</b> <br/>
-<br/>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `# Loop to iterate in the range of table`
-<br/>  &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; `for x in range(0, 3):`<br/>
- <br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;`#Printing the iterator iterator iterator iterator iterator iterator iterator iterator iterator iterator iterator`
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `print(x)` <br/>  <br/> 
-
-* Multiple line comments must be writed with """ (space) (comment) (space) """ at the end <br/>
-* Lines bellow the first one must be allign with the line above <br/>
-
-<br/><b> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Right Example:</b> <br/>
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; `""" Loop to iterate in the range of table`
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `of students """`
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; `for x in range(0, 3):`<br/>
- <br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `# Printing the iterator iterator iterator iterator`
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; `print(x)`<br/>
-<br/><b> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; Wrong Example:</b> <br/>
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; `# Loop to iterate in the range of table bla bla bla bla bla bla`
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; `# Bla bla bla bla bla bla bla`
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; `for x in range(0, 3):`<br/>
- <br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;`#Printing the iterator iterator iterator iterator iterator iterator iterator iterator`
-<br/> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; `print(x)`
 
 ## Routines
 
