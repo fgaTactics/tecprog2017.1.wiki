@@ -201,40 +201,41 @@ for x in range(0, 3):
 
       print(x)
 ```
-## Organizing control structures
+## 3.Organizing control structures
 
-*  Use '(' in paraghaphs decision structures
+<br/><b>3.1 Use '(' in paraghaphs decision structures </b>
 
 _Wrong Example:_
-
-if age >= 18:<br />
-print (maior de idade)<br />
-
+```python
+if age >= 18:
+print (maior de idade)
+```
 _Right Example:_
-if (age >= 18):<br />
-print (maior de idade)<br />
-
-* In a Big conditions put space between they 
-_Wrong Example:_
-
+```python
+if (age >= 18):
+   print (maior de idade)
+```
+<br/><b>3.1 In a Big conditions put space between they</b> 
+<br/>_Wrong Example:_
+```python
 if((name=='Carlos'and age==10)or(name=='Ana'and age == 8)):
-
+```
 _Right Example:_
-
+```python
 if((name == 'Carlos' and age == 10) or (name == 'Ana' and age == 8)):
-
-* Put white lines between paraghaphs
+```
+<br/><b>3.1 Put white lines between paraghaphs</b>
 
 _Wrong Example:_
-
+```python
 name = input ('digite seu nome')<br /> 
 age = input ('digite sua idade')<br /> 
 people = People(name , age) <br />
 print(people.getName()) <br />
 print(people.getAge()) <br />
-
+```
 _Right Example:_
-
+```python
 name = input ('digite seu nome')<br /> 
 age = input ('digite sua idade') <br />
 
@@ -242,7 +243,7 @@ people = People(name,age) <br />
 
 print(people.getName()) <br />
 print(people.getAge()) <br />
-
+```
 ## Indentation of control structures
 
 * When a structure is subordinated to another, it should be indented under that structure.
