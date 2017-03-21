@@ -104,23 +104,23 @@ _Wrong Example:_
 _Right Example:_ 
 ```
 
-            """ Loop to iterate in the range of table 
-                  of students """
+""" Loop to iterate in the range of table 
+      of students """
                    
-            for x in range(0, 3):
+for x in range(0, 3):
 
-                  # Printing the iterator iterator iterator iterator 
+      # Printing the iterator iterator iterator iterator 
 
-                  print(x)
+      print(x)
 ```
 _Wrong Example:_ 
 ```
-            # Loop to iterate in the range of table bla bla bla bla bla bla 
-            # Bla bla bla bla bla bla bla 
-            for x in range(0, 3):
+# Loop to iterate in the range of table bla bla bla bla bla bla 
+# Bla bla bla bla bla bla bla 
+for x in range(0, 3):
 
-             #Printing the iterator
-              print(x)
+#Printing the iterator
+print(x)
 ```
 ## Organizing control structures
 
