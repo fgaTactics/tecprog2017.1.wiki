@@ -4,7 +4,7 @@ The style sheet is entirely based on PEP 8, which is a Python conventions docume
 # Code Layout
 ## 1. Identation
 
-**1.1.** Use 4 spaces per indentation level.
+**1.1. Use 4 spaces per indentation level.**
 
 _Wrong Example:_
 
@@ -20,7 +20,7 @@ if (iterator > constant)
     do_something()  
 ```
 
-**1.2.** Align operands with delimiter's opening.
+**1.2. Align operands with delimiter's opening.**
 
 _Wrong Examples:_
 
@@ -50,7 +50,7 @@ def long_function_name(
         var_four):
     print(var_one)
 ```
-**1.3.** Closing brace/bracket/parenthesis may be lined up under the first character of the line that starts the multi-line construct.
+**1.3. Closing brace/bracket/parenthesis may be lined up under the first character of the line that starts the multi-line construct.**
 
 _Wrong Example:_
 
