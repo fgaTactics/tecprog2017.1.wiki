@@ -4,7 +4,7 @@ The adopted methodology in this project is a hybrid between Scrum and XP, we wil
 
 ## _From Scrum we do:_
 - Sprint: Iterations based on one week period.
-- Product Backlog: Where we will list functionalities and features to be implemented. 
+- Product Backlog: Where we will list functionalities and features of the hole product to be implemented. 
 - Daily Meetings : To talk about what is being done, completed and all the problems that we need to priorize to finish the Sprint. 
 - Kanban : To better visualize the workflow.
 ## _From XP we do:_
