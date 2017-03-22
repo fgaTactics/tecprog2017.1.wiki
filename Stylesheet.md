@@ -442,3 +442,21 @@ _Wrong example:_
 def calcTotal(number_1, number_2):
 
 ```
+
+<br/><b>6.7 Constants should be written in UPPERCASE with underscores separating words.</b>
+
+_Right example:_
+
+```python
+
+MAX_SIZE = 25
+
+```
+
+_Wrong example:_
+
+```python
+
+max_size = 25
+
+```
