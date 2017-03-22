@@ -270,46 +270,14 @@ if (var_1 > 100):
 ```
 (Wrong because the _else_ instruction is indented under the _for_ instruction, but is not subordinated to it)
 
-<br/><b>4.2 Blank lines between “paragraphs” </b>
-
-You should group related statements as in a paragraph of a text. Also, separate them from the other instructions with blank lines.
-
-_Right Example:_
-```python
-var_1 = 0
-var_2 = 2 ** 5
-result = var_1 + var_2
-
-string_1 = “Hello ”
-string_2 = “World!”
-phrase = string + string2
-```
-_Wrong Example 1:_
-```python
-var_1 = 0
-var_2 = 2 ** 5
-result = var_1 + var_2
-string_1 = “Hello ”
-string_2 = “World!”
-phrase = string + string2
-```
-_Wrong Example 2:_
-```python
-var_1 = 0
-string_1 = “Hello ”
-string_2 = “World!”
-var_2 = 2 ** 5
-phrase = string + string2
-result = var_1 + var_2
-```
-<br/><b>4.3 Complicated expressions</b>
+<br/><b>4.2 Complicated expressions</b>
 
 In overly complicated instructions you should write each condition in a line, aligned with the condition's open character.
 
 _Right Example:_
 ```python
 if (((var_1 > var_2) && (var_1 > var_3)) ||
-   ((var_1 > 1) && (var_2 < 10)) || 
+    ((var_1 > 1) && (var_2 < 10)) || 
     (var_3 = 0)):
         do_this( )
 else:
@@ -318,11 +286,11 @@ else:
 _Wrong Example 1:_
 ```python
 if (((var_1 > var_2) && (var_1 > var_3)) ||
-    ((var_1 > 1) && (var_2 < 10)) || 
-     (var_3 = 0)):
-        do_this( )
-    else:
-        do_that( )
+((var_1 > 1) && (var_2 < 10)) || 
+(var_3 = 0)):
+    do_this( )
+else:
+    do_that( )
 ```
 _Wrong Example 2:_
 ```python
