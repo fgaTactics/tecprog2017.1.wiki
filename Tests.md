@@ -14,3 +14,5 @@ To install the pytest we are going to use, type at console:
 * To stop after the first failure add the flag -x: `py.test-3 -x module_name.py`
 * To stop after (N) failures add the flag --maxfail=N: `py.test-3 --maxfail=5 module_name.py`
 
+### More informations at http://doc.pytest.org/en/latest/contents.html
+
