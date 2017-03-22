@@ -345,3 +345,100 @@ _Wrong example:_
 def setBalance (id, balance, date, user):
 
 ```
+
+## 6. Naming Conventions
+
+<br/><b>6.1 Avoid characters 'l' (lowercase letter 'L'), 'O' (uppercase letter 'o') or 'I' (uppercase letter 'i') as single character variable names.</b>
+
+<br/><b>6.2 Class names should use the CapitalizedWords convention.</b>
+
+_Right example:_
+
+```python
+
+class PersonNames:
+
+```
+
+_Wrong example:_
+
+```python
+
+class person_Names:
+
+```
+
+<br/><b>6.3 Variable shoud use lower_case_with_underscores convention.</b>
+
+_Right example:_
+
+```python
+
+person_name = "John"
+person_last_name = "Smith"
+
+```
+
+_Wrong example:_
+
+```python
+
+PersonName = "John"
+PersonLastName = "Smith"
+
+```
+
+<br/><b>6.4 Type variables should use short names following CapitalizedWords convention.</b>
+
+_Right example:_
+
+```python
+
+AnyStr = Var('AnyStr', bytes, str)
+
+```
+
+_Wrong example:_
+
+```python
+
+any_str = Var('any_str', bytes, str)
+
+```
+
+
+<br/><b>6.5 Exeption names should follow class naming convention with the suffix "Error".</b>
+
+_Right example:_
+
+```python
+
+except IOError:
+
+```
+
+_Wrong example:_
+
+```python
+
+except i_o_error:
+
+```
+
+<br/><b>6.6 Function and method names should be lowercase, with words separated by underscores.</b>
+
+_Right example:_
+
+```python
+
+def calc_total(number_1, number_2):
+
+```
+
+_Wrong example:_
+
+```python
+
+def calcTotal(number_1, number_2):
+
+```
