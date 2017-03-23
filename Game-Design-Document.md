@@ -1,34 +1,34 @@
 ## Sumário
 * [Histórico de Revisão](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#1-hist%C3%B3rico-de-revis%C3%A3o)   
-* [Introdução](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#2-introdu%C3%A7%C3%A3o)   
-* [Visão do jogo](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#3-vis%C3%A3o-do-jogo)   
-* [História](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#4-hist%C3%B3ria)   
+* [Introduction](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#2-introdu%C3%A7%C3%A3o)   
+* [Game View](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#3-vis%C3%A3o-do-jogo)   
+* [History](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#4-hist%C3%B3ria)   
 * [Gameplay](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#5-gameplay)   
 * [Detalhamento das peças](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#6-detalhamento-das-pe%C3%A7as)
 * [Mundo do jogo](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#7-mundo-do-jogo)   
 
 
    
-## 1. Histórico de Revisão
+## 1. Revision History
 
 
-## 2. Introdução   
-Este documento tem como objetivo descrever os detalhes do jogo "FGA Tactics", como suas mecânicas básicas, regras, objetivos e ambientação.   
+## 2. Introduction   
+This document aims to describe the details of "FGA Tactics", as its basics mechanics, rules, objectives and environment.   
              
 # FGA Tactics   
 
-## 3. Visão do jogo   
+## 3. Game View   
 
 ### 3.1 Game Logline
 
-O FGA Tactics é um jogo de tabuleiro com elementos de jogos RPG de estratégia em turnos.
+FGA Tactics is a board game with based-turned strategy RPG elements.
 
-### 3.2 Descrição
+### 3.2 Description
 
-O jogo se passa em uma universidade, onde dois jogadores são líderes de exércitos estudantis. Os jogadores escolhem suas peças de acordo com um curso de graduação presente na faculdade. 
-Após o posicionamento de seu exército de acordo com sua estratégia, os dois jogadores iniciam uma batalha por turnos em um tabuleiro buscando eliminar todas as peças do oponente,  atacando o exército adversário ou se protegendo a cada turno de jogada.
+The game takes place in a university, where two players are leaders of student armies. The players choose their pieces according to a graduation course of the college.
+After positioning the armies, the players start a turn-based battle to eliminate all opposing pieces, attacking or protecting themselves in every turn. 
 
-## 4. História
+## 4. History
 
 Certa vez, em uma universidade localizada na Vila do Cerrado, o processo de matrícula dos alunos em matérias foi um tanto quanto conturbado. Eram tempos difíceis, de poucas vagas e turmas, o que fez com que os estudantes ficassem cada vez mais violentos entre si, ao perceberem a distribuição dos seus créditos no famigerado Matrícula Web. Isso fez com que cada curso da universidade começasse a se unir como um clã, até chegar em um ponto onde todo o campus estivesse completamente dividido.
 Com o passar do tempo, as tensões entre os grupos foram se intensificando, todos os alunos estavam ficando cada vez mais violentos, as vagas estavam acabando. Até que um dia os líderes dos clãs propuseram uma batalha final, onde dois clãs lutam por vez até o fim de um deles e o clã vencedor fica com prioridade máxima na matrícula de matérias.
