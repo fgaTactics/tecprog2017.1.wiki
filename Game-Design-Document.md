@@ -1,11 +1,11 @@
-## Sumário
-* [Histórico de Revisão](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#1-hist%C3%B3rico-de-revis%C3%A3o)   
+## Summary
+* [Revision History](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#1-hist%C3%B3rico-de-revis%C3%A3o)   
 * [Introduction](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#2-introdu%C3%A7%C3%A3o)   
 * [Game View](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#3-vis%C3%A3o-do-jogo)   
 * [History](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#4-hist%C3%B3ria)   
 * [Gameplay](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#5-gameplay)   
-* [Detalhamento das peças](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#6-detalhamento-das-pe%C3%A7as)
-* [Mundo do jogo](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#7-mundo-do-jogo)   
+* [Pieces detailing](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#6-detalhamento-das-pe%C3%A7as)
+* [Game World](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#7-mundo-do-jogo)   
 
 
    
@@ -13,9 +13,7 @@
 
 
 ## 2. Introduction   
-This document aims to describe the details of "FGA Tactics", as its basics mechanics, rules, objectives and environment.   
-             
-# FGA Tactics   
+This document aims to describe the details of "FGA Tactics", as its basics mechanics, rules, objectives and environment.      
 
 ## 3. Game View   
 
