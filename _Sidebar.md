@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/Logo.png)
