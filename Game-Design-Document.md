@@ -34,16 +34,16 @@ Com o passar do tempo, as tensões entre os grupos foram se intensificando, todo
 
 ## 5. Gameplay
 
-### 5.1 Descrição
+### 5.1 Description
 
-Cada partida possui uma fase pré-jogo, onde os jogadores escolhem o curso do exército que usarão (Eng. Aeroespacial, Eng. Automotiva, Eng. Eletrônica, Eng. de Energia e Eng. de Software). Após esta escolha, o primeiro jogador posiciona metade de suas peças de acordo com sua estratégia, respeitando as regras de quantidade de cada peça e do total em campo. Em seguida, o segundo jogador posiciona todas as suas peças. Por fim o primeiro jogador coloca suas últimas cinco peças em campo. Quando os dois jogadores estão prontos, o tabuleiro é exibido e quem moverá primeiro será eleito aleatoriamente.
+Each match has a pre-game phase, where the player choose the army that will fight by (Aerospace Engineering, Automotive Engineering, Eletronic Engineering, Energy Engineering and Software Engineering). After this choice, the first player positions half of its pieces, respecting the rules of maximum pieces quantity. Then the second player arranges all of its warriors. Lastly, the first player finishes the positioning of the last half of his pieces. When both players are ready, the board is showed.
 
-### 5.2 Controles    
+### 5.2 Controls    
 
-Os controles das peças serão executados através de cliques de mouse. Cada jogador poderá definir a posição inicial de suas peças conforme sua estratégia, e movimentá-las de acordo com seu interesse e disponibilidade de espaço.
+The controls are performed through mouse clicks. The players can define the initial positioning of their pieces according to the strategy, and move them in agreement with their interest and space availability.
         
 
-### 5.3 Regras
+### 5.3 Rules
 
 Ao iniciar uma partida, o jogador define por qual dos cursos ele deseja batalhar ( Software, Aeroespacial, Energia, Eletrônica ou Automotiva).
 
@@ -63,7 +63,7 @@ Caso uma peça, ao terminar o seu movimento, esteja no alcance de uma peça inim
 Uma peça que esteja no alcance de outra peça inimiga pode realizar uma ação de ataque.
 A peça causa pontos de danos a peça inimiga igual ao número de pontos de ataque descritos nela, reduzidos do número de pontos de defesa descritos na peça inimiga.   
 
-### 5.4 Regras do combate
+### 5.4 Combat Rules
 
 Cada peça possui um valor de ataque mínimo e ataque máximo. Ao realizar um ataque contra uma peça inimiga, o dano causado será um valor aleatório, que esteja entre o intervalo dos valores de mínimo e máximo. Caso o valor de dano causado seja igual a 0, é considerado que o atacante errou o ataque (miss). Se o valor for igual ao valor máximo de ataque, é considerado que o jogador realizou um acerto crítico (dano máximo possível por aquela peça)
 Toda peça, ao ser atacada, tem um valor percentual de defesa que irá reduzir o dano causado a ela, relativo a este percentual.   
@@ -75,8 +75,8 @@ Cada jogador tem 120 segundos no máximo para realizar as ações.
 O primeiro jogador a eliminar todas as peças do oponente, vence a partida.
 
 
-### 5.5 Condição de vitória
-Vence o primeiro líder de exército que acabar com todas as peças do exército adversário.
+### 5.5 Victory Condition
+The first leader to defeat all enemy army, wins.
 
 ## 6. Detalhamento das peças    
 Todos as peças do jogo terão os seguintes status básicos :
