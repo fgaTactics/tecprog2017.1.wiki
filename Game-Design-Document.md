@@ -1,11 +1,11 @@
 ## Summary
-* [Revision History](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#1-hist%C3%B3rico-de-revis%C3%A3o)   
-* [Introduction](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#2-introdu%C3%A7%C3%A3o)   
-* [Game View](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#3-vis%C3%A3o-do-jogo)   
-* [History](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#4-hist%C3%B3ria)   
-* [Gameplay](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#5-gameplay)   
-* [Pieces detailing](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#6-detalhamento-das-pe%C3%A7as)
-* [Game World](https://github.com/CaioNunes/Tecprog-2017.1/wiki/GDD#7-mundo-do-jogo)   
+[1. Revision History](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document#1-revision-history)   
+[2. Introduction](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document#2-introduction)   
+[3. Game View](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document#3-game-view)   
+[4. History](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document#4-history)   
+[5. Gameplay](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document#5-gameplay)   
+[6. Pieces detailing](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document#6-pieces-detailing) <br>
+[7. Game World](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document#7-game-world)   
 
 
    
@@ -78,7 +78,7 @@ O primeiro jogador a eliminar todas as peças do oponente, vence a partida.
 ### 5.5 Victory Condition
 The first leader to defeat all enemy army, wins.
 
-## 6. Detalhamento das peças    
+## 6. Pieces Detailing    
 Todos as peças do jogo terão os seguintes status básicos :
 - Vida
 - Ataque
@@ -135,7 +135,7 @@ Cada jogador irá escolher um curso de graduação único garantindo peças com 
 
 - Maratonista de TEP: Guerreiros do mais alto escalão de Software. São jovens com habilidades e inteligência inimagináveis, todos treinados pelo Grande Sábio dos Cerrados. Esses guerreiros são conhecidos por sua grande agilidade em solucionar problemas aparentemente impossíveis utilizando técnicas precisas. Por onde passam deixam balões das suas soluções, peças aliadas que pegarem os balões são curadas, os inimigos ficam confusos com o nível do código, perdendo vida no processo. Capazes de correr grandes distancias, os maratonistas causam pouco dano e curto alcance, porém, tem uma vida média.
 
-## 7. Mundo do Jogo
+## 7. Game World
 As batalhas mortíferas são travadas em um local inóspito e inabitado (pois assim não feriria a população): a FGA. 
 Três mapas estarão disponíveis para serem ambientadas as lutas, cada um com um design único. Cada mapa terá obstáculos aleatórios surgindo na área de combate
 
