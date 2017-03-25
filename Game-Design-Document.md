@@ -136,8 +136,8 @@ Each player will choose a unique major course that provides pieces with specific
 - Maratonista de TEP: Guerreiros do mais alto escalão de Software. São jovens com habilidades e inteligência inimagináveis, todos treinados pelo Grande Sábio dos Cerrados. Esses guerreiros são conhecidos por sua grande agilidade em solucionar problemas aparentemente impossíveis utilizando técnicas precisas. Por onde passam deixam balões das suas soluções, peças aliadas que pegarem os balões são curadas, os inimigos ficam confusos com o nível do código, perdendo vida no processo. Capazes de correr grandes distancias, os maratonistas causam pouco dano e curto alcance, porém, tem uma vida média.
 
 ## 7. Game World
-As batalhas mortíferas são travadas em um local inóspito e inabitado (pois assim não feriria a população): a FGA. 
-Três mapas estarão disponíveis para serem ambientadas as lutas, cada um com um design único. Cada mapa terá obstáculos aleatórios surgindo na área de combate
+The deadly battles are disputed in a inhospitable and uninhabited local (because so does not hurt the population): The FGA.
+Three maps will be available to set the fights, each one with a unique design. Each map will have random obstacles appearing at the combat area.
 
 ### 7.1 Restaurante Universitário 
 O Restaurante Universitário apresenta tudo aquilo que se espera de um restaurante: mesas, crânios de equinos, animais selvagens e queimadas ao redor. 
