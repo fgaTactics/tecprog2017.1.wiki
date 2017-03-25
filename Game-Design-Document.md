@@ -90,9 +90,9 @@ All pieces of the game will have the following basic status:
 
 ### 6.1 - Description of common pieces
 Each player will choose a unique major course that provides pieces with specific abilities. However, three common pieces will be available to both players. Being them:
-- This piece does not have any specific hability. Attacks only nearby enemies with their fists and is able to walk medium distances to reach the college.
-- Engenheiro: The progress on the common body disciplines of the course changed some warriors calouros in engineers, confused in the decision of their course, still attend showcase disciplines. They are capable to calculate trajectories and attack at distance their opponents with a medium damage thanks to their study of physics and calculus. However many hours of study to conclude three periods, reduced their movements in comparison to the calouros.
-- Professor: Calejados pelas grandes salas de aula, os professores são peças influentes que conseguem atingir vários inimigos com um bom slideshow e salas escuras, podendo causar sonolência em algumas peças adversárias. Caminham pequenas distância entre salas de aula, mas causam grandes danos diretos (principalmente ao IRA) e dano médio em área.
+- Freshman: This piece does not have any specific hability. Attacks only nearby enemies with their fists and is able to walk medium distances to reach the college.
+- Engeneer: The progress on the common body disciplines of the course changed some warriors freshman in engineers, confused in the decision of their course, still attend showcase disciplines. They are capable to calculate trajectories and attack at distance their opponents with a medium damage thanks to their study of physics and calculus. However many hours of study to conclude three periods, reduced their movements in comparison to the freshman.
+- Professor: Experienced for their big classrooms, the professors are influential pieces that can hit in various enemys with a good sildeshow and dark rooms, they can cause somnolence in a few adversary pieces. They walk short distances between classrooms but cause big direct damage (principally to the IRA) and medium damage in area.
     
 ### 6.2 - Descrição das peças de Engenharia Aeroespacial
     
