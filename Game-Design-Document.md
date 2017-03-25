@@ -98,9 +98,9 @@ Each player will choose a unique major course that provides pieces with specific
     
 - Propulsion expert: Says the legend that are few those who reach this level of knowledge in this field. Some even say that those students moves like the light and travel great distances quickly. This piece haves great amount of movement and is somewhat resistent.
 
-- Elefante do Cerrado: São garotos que escolheram dedicar suas vidas ao único propósito de construir aviões cada vez melhores e mais velozes. Esta peça ataca arremessando aeromodelos em longas distâncias.
+- Thick Elephant: They are boys who chosen dedicate their lifes for a single porpose of building airplanes each time better and faster. This piece attacks trhowing aircraft models through long distances.
 
-- Projetista de Satélites: É um grupo muito distinto e preparado, esses seguidores do Chantaísmo possuem habilidades fora do comum, com seus cálculos complexos e sua fluência em italiano (requisito para entrar no grupo). Conseguem lançar foguetes que depositam satélites em órbita que podem mapear qualquer área do planeta. As informações obtidas podem ser repassadas para outro aluno que por sua vez tem seu campo de visão aumentado podendo caminhar maiores distâncias. Esta peça pode buffar o range de ataque de uma peça que não seja ela mesma, este buff dura enquanto a peça estiver viva e só pode estar ativo em uma única peça. 
+- Satellite projector: This is a very distinct and prepared group, these Chantaísm followers have unusual skills like their complex calculus and their italian fluency (requirement to enter at the group). They can launch rockets that put satellites in orbit, mapping any area of the planet. The informations obtained can be passed to other student who have his vision camp enlarged, allowing this student to walk long distances. This piece can give a buff  of attack range to another piece, this buff remains while the piece is alive and can only be active in a unique piece.
 
 
 ### 6.3 - Descrição das peças de Engenharia Automotiva
