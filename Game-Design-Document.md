@@ -79,18 +79,18 @@ O primeiro jogador a eliminar todas as peças do oponente, vence a partida.
 The first leader to defeat all enemy army, wins.
 
 ## 6. Pieces Detailing    
-Todos as peças do jogo terão os seguintes status básicos :
-- Vida
-- Ataque
-- Range (em quadrados)
-- Defesa (porcentagem)
-- Quantidade de movimento (em quadrados)
-- Penalidade
-- Habilidade   
+All pieces of the game will have the following basic status:
+- Life
+- Atack
+- Range (in squares)
+- Defense (in percentage)
+- Amount of movement (in squares)
+- Penality
+- Hability
 
-### 6.1 - Descrição das peças comuns
-Cada jogador irá escolher um curso de graduação único garantindo peças com habilidades específicas. Entretanto, três peças comuns estarão disponíveis para todos. Sendo elas:
-- Calouro: Uma peça que não tem nenhuma habilidade específica ainda determinada, ataca apenas inimigos próximos com seus punhos e é capaz de andar distâncias médias para chegar a faculdade.
+### 6.1 - Description of common pieces
+Each player will choose a unique major course that provides pieces with specific abilities. However, three common pieces will be available to both players. Being them:
+- This piece does not have any specific hability. Attacks only nearby enemies with their fists and is able to walk medium distances to reach the college.
 - Engenheiro: O avanço nas disciplinas do tronco comum transformaram alguns calouros guerreiros em engenheiros, confusos na decisão de seu curso ainda participam de matérias vitrines. São capazes de calcular trajetórias e atacar a distância seus oponentes com um dano médio, graças ao estudo de física e cálculo. Mas as muitas horas de estudo para concluir os três períodos, eles têm capacidade reduzida de movimento em comparação aos calouros e danos baixos em distâncias curtas.
 - Professor: Calejados pelas grandes salas de aula, os professores são peças influentes que conseguem atingir vários inimigos com um bom slideshow e salas escuras, podendo causar sonolência em algumas peças adversárias. Caminham pequenas distância entre salas de aula, mas causam grandes danos diretos (principalmente ao IRA) e dano médio em área.
     
