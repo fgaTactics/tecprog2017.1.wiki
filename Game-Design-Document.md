@@ -94,9 +94,9 @@ Each player will choose a unique major course that provides pieces with specific
 - Engeneer: The progress on the common body disciplines of the course changed some warriors freshman in engineers, confused in the decision of their course, still attend showcase disciplines. They are capable to calculate trajectories and attack at distance their opponents with a medium damage thanks to their study of physics and calculus. However many hours of study to conclude three periods, reduced their movements in comparison to the freshman.
 - Professor: Experienced for their big classrooms, the professors are influential pieces that can hit in various enemys with a good sildeshow and dark rooms, they can cause somnolence in a few adversary pieces. They walk short distances between classrooms but cause big direct damage (principally to the IRA) and medium damage in area.
     
-### 6.2 - Descrição das peças de Engenharia Aeroespacial
+### 6.2 - Description of Aerospace Engineering pieces
     
-- Especialista em propulsão: Diz a lenda que são poucos os que atingem este nível de conhecimento nesta área. Alguns chegam a dizer que estes alunos se movem como a luz e percorrem grandes distâncias rapidamente. Esta peça tem grande quantidade de movimento e é um tanto quanto resistente.
+- Propulsion expert: Says the legend that are few those who reach this level of knowledge in this field. Some even say that those students moves like the light and travel great distances quickly. This piece haves great amount of movement and is somewhat resistent.
 
 - Elefante do Cerrado: São garotos que escolheram dedicar suas vidas ao único propósito de construir aviões cada vez melhores e mais velozes. Esta peça ataca arremessando aeromodelos em longas distâncias.
 
