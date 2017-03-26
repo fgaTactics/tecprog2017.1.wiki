@@ -139,11 +139,11 @@ Each player will choose a unique major course that provides pieces with specific
 The deadly battles are disputed in a inhospitable and uninhabited local (because so does not hurt the population): The FGA.
 Three maps will be available to set the fights, each one with a unique design. Each map will have random obstacles appearing at the combat area.
 
-### 7.1 Restaurante Universitário 
-O Restaurante Universitário apresenta tudo aquilo que se espera de um restaurante: mesas, crânios de equinos, animais selvagens e queimadas ao redor. 
+### 7.1 Universitary Restaurant
+The Universitary Restaurant presents everything that is expected of a restaurant: tables, horse skulls, savage animals and fires around. 
 
-### 7.2 Prédio dos Professores (UED)
-No UED é onde se concentra o arsenal tecnológico da FGA, como pode ser observado pelos carros batidos na entrada. Aqui se encontram laboratórios, ferramentas e todo tipo de bugiganga engenheirística. O mapa também contém os ajudantes da limpeza sempre dispostos a te dar um banho (antes mesmo você pedir!) com seus baldes. 
+### 7.2 Professors Building (UED)
+At the UED is where the technological arsenal of FGA is concentrated, how can it be observed by the crashed cars at the entrance. In here are located laboratories, tools and all types of engeneering trinket. The map also contains the cleaning helpers, always willing to give you a wash (even before you ask!) with their buckets. 
 
-### 7.3 Prédio dos Alunos (UAC) 
-Por fim temos o UAC. Dividido entre partidas de truco, monitorias de Cálculo e preços exorbitantes nO Belisco, o mapa é uma divisão por si só. 
+### 7.3 Students Building (UAC)
+At the end we have the UAC. Divided between matches of truco, monitories of calculus and exorbitant prices at de obelisco, the map is a division by himself.
