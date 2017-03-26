@@ -64,15 +64,11 @@ It will cause damage to the enemy piece, in proportion to the involved pieces st
 
 ### 5.4 Combat Rules
 
-Cada peça possui um valor de ataque mínimo e ataque máximo. Ao realizar um ataque contra uma peça inimiga, o dano causado será um valor aleatório, que esteja entre o intervalo dos valores de mínimo e máximo. Caso o valor de dano causado seja igual a 0, é considerado que o atacante errou o ataque (miss). Se o valor for igual ao valor máximo de ataque, é considerado que o jogador realizou um acerto crítico (dano máximo possível por aquela peça)
-Toda peça, ao ser atacada, tem um valor percentual de defesa que irá reduzir o dano causado a ela, relativo a este percentual.   
+Each piece has a mininum and a maximum attack values. When attacking an enemy piece, the damage will be a random value within the minimum and maximum attack values. If the damage is 0, it is considered that the attacker missed the attack. 
 
-Exemplo : peça 1 com valor de ataque mínimo 0 e máximo 10, realiza um ataque e causa dano de valor 5. Peça 2 tem uma defesa que corresponde a 70% do valor do ataque. Ao calcular, somente 70% do dano causado (5) será aplicado efetivamente a peça 2, o que resultado em uma perda de vida referentes a 3.5 pontos. < Podemos usar somente valores inteiros, arredondando esse valor para baixo ou para cima em todo os cálculos >.
+Every piece, when attacked, has a  defense percentage value that will, proportionally, reduce the damage suffered.
 
-Cada jogador tem 120 segundos no máximo para realizar as ações.
-
-O primeiro jogador a eliminar todas as peças do oponente, vence a partida.
-
+The players have, each, 120 seconds to make their actions.
 
 ### 5.5 Victory Condition
 The first leader to defeat all enemy army, wins.
