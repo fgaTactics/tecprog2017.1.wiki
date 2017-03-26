@@ -28,9 +28,8 @@ After positioning the armies, the players start a turn-based battle to eliminate
 
 ## 4. History
 
-Certa vez, em uma universidade localizada na Vila do Cerrado, o processo de matrícula dos alunos em matérias foi um tanto quanto conturbado. Eram tempos difíceis, de poucas vagas e turmas, o que fez com que os estudantes ficassem cada vez mais violentos entre si, ao perceberem a distribuição dos seus créditos no famigerado Matrícula Web. Isso fez com que cada curso da universidade começasse a se unir como um clã, até chegar em um ponto onde todo o campus estivesse completamente dividido.
-Com o passar do tempo, as tensões entre os grupos foram se intensificando, todos os alunos estavam ficando cada vez mais violentos, as vagas estavam acabando. Até que um dia os líderes dos clãs propuseram uma batalha final, onde dois clãs lutam por vez até o fim de um deles e o clã vencedor fica com prioridade máxima na matrícula de matérias.
-
+Unce upon a time, at a university located in the Cerrado Village, the college matters registration process was kinda messy. It was hard times, the class shortage made the students increasingly violent. Therefore, each university course began to cluster like a clan, until the university was totally divided. 
+To bring an end to the war, the clan leaders proposed a final tournament, where two clans, each time, fought. The winner gets the maximum priority in the classes.
 
 ## 5. Gameplay
 
@@ -79,28 +78,28 @@ O primeiro jogador a eliminar todas as peças do oponente, vence a partida.
 The first leader to defeat all enemy army, wins.
 
 ## 6. Pieces Detailing    
-All pieces of the game will have the following basic status:
-- Life
-- Atack
-- Range (in squares)
-- Defense (in percentage)
-- Amount of movement (in squares)
-- Penality
-- Hability
+Todos as peças do jogo terão os seguintes status básicos :
+- Vida
+- Ataque
+- Range (em quadrados)
+- Defesa (porcentagem)
+- Quantidade de movimento (em quadrados)
+- Penalidade
+- Habilidade   
 
-### 6.1 - Description of common pieces
-Each player will choose a unique major course that provides pieces with specific abilities. However, three common pieces will be available to both players. Being them:
-- Freshman: This piece does not have any specific hability. Attacks only nearby enemies with their fists and is able to walk medium distances to reach the college.
-- Engeneer: The progress on the common body disciplines of the course changed some warriors freshman in engineers, confused in the decision of their course, still attend showcase disciplines. They are capable to calculate trajectories and attack at distance their opponents with a medium damage thanks to their study of physics and calculus. However many hours of study to conclude three periods, reduced their movements in comparison to the freshman.
-- Professor: Experienced for their big classrooms, the professors are influential pieces that can hit in various enemys with a good sildeshow and dark rooms, they can cause somnolence in a few adversary pieces. They walk short distances between classrooms but cause big direct damage (principally to the IRA) and medium damage in area.
+### 6.1 - Descrição das peças comuns
+Cada jogador irá escolher um curso de graduação único garantindo peças com habilidades específicas. Entretanto, três peças comuns estarão disponíveis para todos. Sendo elas:
+- Calouro: Uma peça que não tem nenhuma habilidade específica ainda determinada, ataca apenas inimigos próximos com seus punhos e é capaz de andar distâncias médias para chegar a faculdade.
+- Engenheiro: O avanço nas disciplinas do tronco comum transformaram alguns calouros guerreiros em engenheiros, confusos na decisão de seu curso ainda participam de matérias vitrines. São capazes de calcular trajetórias e atacar a distância seus oponentes com um dano médio, graças ao estudo de física e cálculo. Mas as muitas horas de estudo para concluir os três períodos, eles têm capacidade reduzida de movimento em comparação aos calouros e danos baixos em distâncias curtas.
+- Professor: Calejados pelas grandes salas de aula, os professores são peças influentes que conseguem atingir vários inimigos com um bom slideshow e salas escuras, podendo causar sonolência em algumas peças adversárias. Caminham pequenas distância entre salas de aula, mas causam grandes danos diretos (principalmente ao IRA) e dano médio em área.
     
-### 6.2 - Description of Aerospace Engineering pieces
+### 6.2 - Descrição das peças de Engenharia Aeroespacial
     
-- Propulsion expert: Says the legend that are few those who reach this level of knowledge in this field. Some even say that those students moves like the light and travel great distances quickly. This piece haves great amount of movement and is somewhat resistent.
+- Especialista em propulsão: Diz a lenda que são poucos os que atingem este nível de conhecimento nesta área. Alguns chegam a dizer que estes alunos se movem como a luz e percorrem grandes distâncias rapidamente. Esta peça tem grande quantidade de movimento e é um tanto quanto resistente.
 
-- Thick Elephant: They are boys who chosen dedicate their lifes for a single porpose of building airplanes each time better and faster. This piece attacks trhowing aircraft models through long distances.
+- Elefante do Cerrado: São garotos que escolheram dedicar suas vidas ao único propósito de construir aviões cada vez melhores e mais velozes. Esta peça ataca arremessando aeromodelos em longas distâncias.
 
-- Satellite projector: This is a very distinct and prepared group, these Chantaísm followers have unusual skills like their complex calculus and their italian fluency (requirement to enter at the group). They can launch rockets that put satellites in orbit, mapping any area of the planet. The informations obtained can be passed to other student who have his vision camp enlarged, allowing this student to walk long distances. This piece can give a buff  of attack range to another piece, this buff remains while the piece is alive and can only be active in a unique piece.
+- Projetista de Satélites: É um grupo muito distinto e preparado, esses seguidores do Chantaísmo possuem habilidades fora do comum, com seus cálculos complexos e sua fluência em italiano (requisito para entrar no grupo). Conseguem lançar foguetes que depositam satélites em órbita que podem mapear qualquer área do planeta. As informações obtidas podem ser repassadas para outro aluno que por sua vez tem seu campo de visão aumentado podendo caminhar maiores distâncias. Esta peça pode buffar o range de ataque de uma peça que não seja ela mesma, este buff dura enquanto a peça estiver viva e só pode estar ativo em uma única peça. 
 
 
 ### 6.3 - Descrição das peças de Engenharia Automotiva
@@ -136,14 +135,14 @@ Each player will choose a unique major course that provides pieces with specific
 - Maratonista de TEP: Guerreiros do mais alto escalão de Software. São jovens com habilidades e inteligência inimagináveis, todos treinados pelo Grande Sábio dos Cerrados. Esses guerreiros são conhecidos por sua grande agilidade em solucionar problemas aparentemente impossíveis utilizando técnicas precisas. Por onde passam deixam balões das suas soluções, peças aliadas que pegarem os balões são curadas, os inimigos ficam confusos com o nível do código, perdendo vida no processo. Capazes de correr grandes distancias, os maratonistas causam pouco dano e curto alcance, porém, tem uma vida média.
 
 ## 7. Game World
-The deadly battles are disputed in a inhospitable and uninhabited local (because so does not hurt the population): The FGA.
-Three maps will be available to set the fights, each one with a unique design. Each map will have random obstacles appearing at the combat area.
+As batalhas mortíferas são travadas em um local inóspito e inabitado (pois assim não feriria a população): a FGA. 
+Três mapas estarão disponíveis para serem ambientadas as lutas, cada um com um design único. Cada mapa terá obstáculos aleatórios surgindo na área de combate
 
-### 7.1 Universitary Restaurant
-The Universitary Restaurant presents everything that is expected of a restaurant: tables, horse skulls, savage animals and fires around. 
+### 7.1 Restaurante Universitário 
+O Restaurante Universitário apresenta tudo aquilo que se espera de um restaurante: mesas, crânios de equinos, animais selvagens e queimadas ao redor. 
 
-### 7.2 Professors Building (UED)
-At the UED is where the technological arsenal of FGA is concentrated, how can it be observed by the crashed cars at the entrance. In here are located laboratories, tools and all types of engeneering trinket. The map also contains the cleaning helpers, always willing to give you a wash (even before you ask!) with their buckets. 
+### 7.2 Prédio dos Professores (UED)
+No UED é onde se concentra o arsenal tecnológico da FGA, como pode ser observado pelos carros batidos na entrada. Aqui se encontram laboratórios, ferramentas e todo tipo de bugiganga engenheirística. O mapa também contém os ajudantes da limpeza sempre dispostos a te dar um banho (antes mesmo você pedir!) com seus baldes. 
 
-### 7.3 Students Building (UAC)
-At the end we have the UAC. Divided between matches of truco, monitories of calculus and exorbitant prices at de obelisco, the map is a division by himself.
+### 7.3 Prédio dos Alunos (UAC) 
+Por fim temos o UAC. Dividido entre partidas de truco, monitorias de Cálculo e preços exorbitantes nO Belisco, o mapa é uma divisão por si só. 
