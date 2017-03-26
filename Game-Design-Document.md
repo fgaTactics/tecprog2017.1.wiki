@@ -89,7 +89,7 @@ Each player will choose a unique major course that provides pieces with specific
 - Engeneer: The progress on the common body disciplines of the course changed some warriors freshman in engineers, confused in the decision of their course, still attend showcase disciplines. They are capable to calculate trajectories and attack at distance their opponents with a medium damage thanks to their study of physics and calculus. However many hours of study to conclude three periods, reduced their movements in comparison to the freshman.
 - Professor: Experienced for their big classrooms, the professors are influential pieces that can hit in various enemys with a good sildeshow and dark rooms, they can cause somnolence in a few adversary pieces. They walk short distances between classrooms but cause big direct damage (principally to the IRA) and medium damage in area.
     
-### 6.2 - Descrição das peças de Engenharia Aeroespacial
+### 6.2 - Description of Aerospace Engineering pieces
      
 - Propulsion expert: Says the legend that are few those who reach this level of knowledge in this field. Some even say that those students moves like the light and travel great distances quickly. This piece haves great amount of movement and is somewhat resistent.
 
@@ -98,12 +98,12 @@ Each player will choose a unique major course that provides pieces with specific
 - Satellite projector: This is a very distinct and prepared group, these Chantaísm followers have unusual skills like their complex calculus and their italian fluency (requirement to enter at the group). They can launch rockets that put satellites in orbit, mapping any area of the planet. The informations obtained can be passed to other student who have his vision camp enlarged, allowing this student to walk long distances. This piece can give a buff  of attack range to another piece, this buff remains while the piece is alive and can only be active in a unique piece.
 
 
-### 6.3 - Descrição das peças de Engenharia Automotiva
-- Projetista de estruturas: São guerreiros espirituosos e muitas vezes muito criativos, esses jovens têm habilidades precisas em projetar estruturas de veículos. Estes guerreiros  conseguem ajudar seus aliados dando uma boa mobilidade para eles. Esta peça tem baixo ataque, boa mobilidade e pode buffar peças aliadas dando certa quantidade de movimento.
+### 6.3 - Description of Automotive Engineering pieces
+- Structural Designer: These witty and very creative warriors have precise abilities to design vehicle structures. A structural designer can help his allies improving their mobility. This piece has a low attack, a good mobility and can give a mobility bonus to thir allies.
 
-- Piloto de Baja: Os audaciosos pilotos, apesar de não poderem usar seus veículos na faculdade, atraem a atenção de todos, quando passam por aí com sua roupa a prova de fogo e seu capacete. Esta peça tem baixa quantidade de movimento, alta defesa, alta vida e ataque baixo, além disso ela obriga que peças inimigas próximas ataquem apenas ela. (taunt)
-        
-- Grande Soldador: Esse guerreiro jamais teve sua identidade revelada, pois sua máscara de soldador nunca é retirada. Alguns acreditam que ele a usa para esconder uma grande cicatriz (causada num acidente com água de bateria) ou um caso agravante de acne. Esta peça tem vida alta, defesa alta, médio/baixo movimento e ataque médio.
+- Baja Pilot: They are audacious racers that attract everyone's attention with their helmets and fireproof overalls, although they can't use their cars in the campus. This piece has low mobility and attack, high defense and life. Besides that, the Baja Pilot forces the near enemy pieces to attack only him _(taunt)_. 
+
+- The Great Welder: This warior never had his indentity reveled because of his welding mask, that has never been removed. Some believe that he use it to hide a big scar caused by an accident with battery acid, others claim that is just because a huge acne problem. This piece has high life and defense, medium attack and medium/low mobility.
 
 
 ### 6.4 - Descrição das peças de Engenharia Eletrônica 
