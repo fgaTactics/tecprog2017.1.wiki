@@ -93,7 +93,7 @@ Each player will choose a unique major course that provides pieces with specific
      
 - Propulsion expert: Says the legend that are few those who reach this level of knowledge in this field. Some even say that those students moves like the light and travel great distances quickly. This piece haves great amount of movement and is somewhat resistent.
 
-- Thick Elephant: They are boys who chosen dedicate their lifes for a single porpose of building airplanes each time better and faster. This piece attacks trhowing aircraft models through long distances.
+- _Cerrado_ Elephant: They are boys who chosen dedicate their lifes for a single porpose of building airplanes each time better and faster. This piece attacks trhowing aircraft models through long distances.
 
 - Satellite projector: This is a very distinct and prepared group, these Chantaísm followers have unusual skills like their complex calculus and their italian fluency (requirement to enter at the group). They can launch rockets that put satellites in orbit, mapping any area of the planet. The informations obtained can be passed to other student who have his vision camp enlarged, allowing this student to walk long distances. This piece can give a buff  of attack range to another piece, this buff remains while the piece is alive and can only be active in a unique piece.
 
