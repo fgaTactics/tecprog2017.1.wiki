@@ -44,23 +44,23 @@ The controls are performed through mouse clicks. The players can define the init
 
 ### 5.3 Rules
 
-Ao iniciar uma partida, o jogador define por qual dos cursos ele deseja batalhar ( Software, Aeroespacial, Energia, Eletrônica ou Automotiva).
+When starting a match, the player chooses which courses it will battle for (Software, Aerospace, Energy, Eletronic or Automotive).
+Then, the player prepares a 10-piece deck (mandatory) from all 15 pieces available (6 specific, 9 generic).
 
-O jogador então elabora um deck de 10 peças (obrigatoriamente) de um total de 15 peças disponíveis para aquele curso ( 6 específicas (3 peças específicas diferentes, 2 de cada) e 9  genéricas (3 peças genéricas diferentes, 3 peças de cada)), para utilização em combate.
+**Deck Elaboration:**
+Each player alternately positions its pieces (following the rules described in 5.1), on the 8x10 spaces board.
+_Initial Positioning Area:_ 3 columns for each player.
 
-Elaboração do deck:
-Cada jogador escolhe alternadamente (5p1, 10p2, 5p1), uma das 15 peças disponíveis e a posiciona em uma das áreas iniciais do tabuleiro de dimensões 8x10.
-Área inicial de posicionamento : 3 colunas de cada lado.
 
-Durante o turno de cada jogador, ele pode realizar UMA das DUAS possíveis ações :   
+During each turn, the player can perform ONE of TWO possible actions:
 
-* Andar: 
-Uma peça pode ser movimentada somente em linha reta pela quantidade de casas igual ao número de pontos de movimento descrito na peça.   
-Caso uma peça, ao terminar o seu movimento, esteja no alcance de uma peça inimiga, ela poderá imediatamente realizar um ataque.
+* _Walking_: 
+A piece can only be moved in a straight line according to the maximum number of houses defined for that piece.
+If the piece, finished its movement, reaches an enemy, it can immediatly attack it. 
 
-* Atacar:
-Uma peça que esteja no alcance de outra peça inimiga pode realizar uma ação de ataque.
-A peça causa pontos de danos a peça inimiga igual ao número de pontos de ataque descritos nela, reduzidos do número de pontos de defesa descritos na peça inimiga.   
+* _Attacking_:
+If a piece range reaches an enemy, it can perform an attack.
+It will cause damage to the enemy piece, in proportion to the involved pieces status.
 
 ### 5.4 Combat Rules
 
