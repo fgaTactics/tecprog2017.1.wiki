@@ -119,21 +119,21 @@ Each player will choose a unique major course that provides pieces with specific
 ### 6.5 - Description of Energy Engineering pieces
 - Biogamense: After a traumatic experience with a certain discipline, this group of students was possessed by the spirit of Enaisoj, who only believes in the good of the environment and hates humans. This spirit gives strong powers to them, but to possess this power one must pay a high price. This piece attacks from afar, has high attack, low defense, average life and medium mobility.
 
-- Trainee at Itaipu: After returning from the internship in Itaipú, this student was faced with the impossibility of enrolling in the TCC (thanks to the Matricula Web). Combining the skills acquired at the stage to the rage of MW, it causes powerful electrical damages, in addition to being able to cause a blackout in all the opposing team. This piece has the ability to cause a blackout on the opposing team (Making him lose a round
+- Trainee at _Itaipu_: After returning from the internship in Itaipú, this student was faced with the impossibility of enrolling in the TCC (thanks to the Matricula Web). Combining the skills acquired at the stage to the rage of MW, it causes powerful electrical damages, in addition to being able to cause a blackout in all the opposing team. This piece has the ability to cause a blackout on the opposing team (Making him lose a round
 )*.
 
-- Employee of the Matriz: Specialist in solar panels and active participant of the MEJ. A medium piece in status, but can raise its solar plate and strengthen the whole team with extra energy, giving attack, movement and defense bonuses for all the allied pieces.
+- Employee of the _Matriz_: Specialist in solar panels and active participant of the MEJ. A medium piece in status, but can raise its solar plate and strengthen the whole team with extra energy, giving attack, movement and defense bonuses for all the allied pieces.
 
 
 _* This ability can only be used once per match._
 
-### 6.6 - Descrição das peças de Engenharia de Software
-    
-- Estagiário do CPD: Novato na arte de código, mas especialista em redes. Seu tempo trabalhando na manutenção do caos da internet da FGA tornou este jovem um perito em Firewalls. Nenhuma informação mal intencionada é capaz de passar pelo olhar deste jovem. A segurança de toda a equipe é aumentada quando esta peça está em campo. Seus status são baixos, mas possui alta defesa lógica.
+### 6.6 - Description of Software Engineering pieces
 
-- Testemunhas de Javá: Alguns jovens sobreviventes do clã de Vandovisk ainda espalham a palavra da tribo russa devota de um conhecido paradigma. São guerreiros que passaram todo um semestre treinando rigorosamente (principalmente quanto à formatos de arquivos compactados). Isso permitiu que dominassem os princípios básicos da Orientação a Objetos em Java. Possui fortes ataques a distância, mas seu alcance é médio, sofrendo penalidades de dano a longas distâncias. Seu movimento médio e tem vida média.   
+- CPD Trainee: Newcomer to the art of code, but specialist in networking. His time working on maintaining the Internet chaos of FGA has made this young man an expert in Firewalls. No malicious information can pass through this young man's gaze. The safety of all staff is increased when this piece is in the field. Their status are low, but it has high logical defense.
 
-- Maratonista de TEP: Guerreiros do mais alto escalão de Software. São jovens com habilidades e inteligência inimagináveis, todos treinados pelo Grande Sábio dos Cerrados. Esses guerreiros são conhecidos por sua grande agilidade em solucionar problemas aparentemente impossíveis utilizando técnicas precisas. Por onde passam deixam balões das suas soluções, peças aliadas que pegarem os balões são curadas, os inimigos ficam confusos com o nível do código, perdendo vida no processo. Capazes de correr grandes distancias, os maratonistas causam pouco dano e curto alcance, porém, tem uma vida média.
+- Javah Witnesses: Some young survivors of the Vandovisk clan still spread the word of the devout Russian tribe of a well-known paradigm. They are warriors who have spent a whole semester training rigorously (especially in compressed file formats). This allowed them to master the basics of Object Orientation in Java. It has strong long attacks, but has a medium range, suffering damage penalties at long distances. It has medium health and mobility.
+
+- TEP Marathonist: Warriors of the highest rank of Software. They are young people with unimaginable abilities and intelligence, all trained by the Great Sage of the Cerrado. These warriors are known for their great agility in solving seemingly impossible problems using precise techniques. Wherever they pass, they leave balloons of their solutions. Allied pieces that catch the balloons are healed. The enemies are confused by the complexity of the code, losing life in the process. Able to run great distances, marathon runners do little damage in a short range, and have a medium health.
 
 ## 7. Game World
 The deadly battles are disputed in a inhospitable and uninhabited local (because so does not hurt the population): The FGA.
