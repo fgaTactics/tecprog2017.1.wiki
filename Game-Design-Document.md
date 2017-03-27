@@ -75,7 +75,7 @@ The first leader to defeat all enemy army, wins.
 
 ## 6. Pieces Detailing
 All pieces of the game will have the following basic status:
-- Life
+- Health
 - Atack
 - Range (in squares)
 - Defense (in percentage)
@@ -101,27 +101,31 @@ Each player will choose a unique major course that provides pieces with specific
 ### 6.3 - Description of Automotive Engineering pieces
 - Structural Designer: These witty and very creative warriors have precise abilities to design vehicle structures. A structural designer can help his allies improving their mobility. This piece has a low attack, a good mobility and can give a mobility bonus to thir allies.
 
-- Baja Pilot: They are audacious racers that attract everyone's attention with their helmets and fireproof overalls, although they can't use their cars in the campus. This piece has low mobility and attack, high defense and life. Besides that, the Baja Pilot forces the near enemy pieces to attack only him _(taunt)_. 
+- Baja Pilot: They are audacious racers that attract everyone's attention with their helmets and fireproof overalls, although they can't use their cars in the campus. This piece has low mobility and attack, high defense and health. Besides that, the Baja Pilot forces the near enemy pieces to attack only him _(taunt)_. 
 
-- The Great Welder: This warior never had his indentity reveled because of his welding mask, that has never been removed. Some believe that he use it to hide a big scar caused by an accident with battery acid, others claim that is just because a huge acne problem. This piece has high life and defense, medium attack and medium/low mobility.
+- The Great Welder: This warior never had his indentity reveled because of his welding mask, that has never been removed. Some believe that he use it to hide a big scar caused by an accident with battery acid, others claim that is just because a huge acne problem. This piece has high health and defense, medium attack and medium/low mobility.
 
 
-### 6.4 - Descrição das peças de Engenharia Eletrônica 
-    
-- Programador em VHDL: Jovem recém-chegado ao cerrado. Empolgado quanto à chance de conhecer técnicas de montagem de circuitos em protoboard, acabou se deparando com a arte negra de VHDL, até  hoje sequer dominada pelos professores. Após superar esse grande desafio tornou-se capaz de usar essa magia para projetar ataques longos. Esta peça possui ataque médio, defesa média, vida média e mobilidade baixa.
+### 6.4 - Description of Electronic Engineering pieces
 
-- Biomédico: Esta peça possui ataque baixo, defesa e vida médias, mobilidade média e a habilidade de curar seus parceiros de time (10% de vida).
+- VHDL Programmer: He is a newcomer in the _cerrado_. Excited with the opportunity to learn the techniques of circuit assembly in protoboards, he came across the VHDL black magic, until today even dominated by teachers. After mastering this great challenge, he became capable of use that magic to fire long attacks. This piece has medium attack, defense, health and a low mobility.
+
+- Biomedic: This piece has a low attack and  medium health, defense and mobility, besides the ability of heal his allies (Heals 10% of health) 
+
+- Arduino enthusiast: A real master of Arduino connexions. His wireless modules and electric attacks enables him to attack any enemy that is in the attack range of his allies. This piece has a medium attack (Since it depends on other pieces range), medium/high health, but has a low mobility, due to his heavy backpack full with equipaments.
 
 - Entusiasta de Arduino: Um verdadeiro mestre das conexões via arduino. Com seus módulos wireless e ataques elétricos esta peça é capaz de atacar qualquer alvo que esteja no alcance de outra peça aliada. Seus ataques tem dano médio (já que depende do range de outras peças), sua vida é média-alta, mas tem mobilidade reduzida pelo peso da sua mochila de equipamentos e a falta de tomadas (vários roteadores e power banks).
 
-### 6.5 - Descrição das peças de Engenharia de Energia
-- Biogamense: After a traumatic experience with a certain discipline, this group of students was possessed by the spirit of Enaisog, who only believes in the good of the environment and hates humans. This spirit gives strong powers to them, but to possess this power one must pay a high price. This piece attacks from afar, has high attack, low defense, average life and medium mobility.
+### 6.5 - Description of Energy Engineering pieces
+- Biogamense: After a traumatic experience with a certain discipline, this group of students was possessed by the spirit of Enaisoj, who only believes in the good of the environment and hates humans. This spirit gives strong powers to them, but to possess this power one must pay a high price. This piece attacks from afar, has high attack, low defense, average life and medium mobility.
 
 - Trainee at Itaipu: After returning from the internship in Itaipú, this student was faced with the impossibility of enrolling in the TCC (thanks to the Matricula Web). Combining the skills acquired at the stage to the rage of MW, it causes powerful electrical damages, in addition to being able to cause a blackout in all the opposing team. This piece has the ability to cause a blackout on the opposing team (Making him lose a round
 )*.
-* This ability can only be used once per match.
 
 - Employee of the Matriz: Specialist in solar panels and active participant of the MEJ. A medium piece in status, but can raise its solar plate and strengthen the whole team with extra energy, giving attack, movement and defense bonuses for all the allied pieces.
+
+
+_* This ability can only be used once per match._
 
 ### 6.6 - Descrição das peças de Engenharia de Software
     
