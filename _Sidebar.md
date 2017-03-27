@@ -1,5 +1,4 @@
 ![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/Logo.png)
-
 <b>[Home](https://github.com/fgaTactics/tecprog2017.1/wiki)</b>
 
 <b>[Game Design Document](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document)</b>
