@@ -117,11 +117,11 @@ Each player will choose a unique major course that provides pieces with specific
 ### 6.5 - Descrição das peças de Engenharia de Energia
 - Biogamense: After a traumatic experience with a certain discipline, this group of students was possessed by the spirit of Enaisog, who only believes in the good of the environment and hates humans. This spirit gives strong powers to them, but to possess this power one must pay a high price. This piece attacks from afar, has high attack, low defense, average life and medium mobility.
 
-- Estagiária de Itaipu: After returning from the internship in Itaipú, this student was faced with the impossibility of enrolling in the TCC (thanks to the Matricula Web). Combining the skills acquired at the stage to the rage of MW, it causes powerful electrical damages, in addition to being able to cause a blackout in all the opposing team. This piece has the ability to cause a blackout on the opposing team (Making him lose a round
+- Trainee at Itaipu: After returning from the internship in Itaipú, this student was faced with the impossibility of enrolling in the TCC (thanks to the Matricula Web). Combining the skills acquired at the stage to the rage of MW, it causes powerful electrical damages, in addition to being able to cause a blackout in all the opposing team. This piece has the ability to cause a blackout on the opposing team (Making him lose a round
 )*.
 * This ability can only be used once per match.
 
-- Funcionário da Matriz: Specialist in solar panels and active participant of the MEJ. A medium piece in status, but can raise its solar plate and strengthen the whole team with extra energy, giving attack, movement and defense bonuses for all the allied pieces.
+- Employee of the Matriz: Specialist in solar panels and active participant of the MEJ. A medium piece in status, but can raise its solar plate and strengthen the whole team with extra energy, giving attack, movement and defense bonuses for all the allied pieces.
 
 ### 6.6 - Descrição das peças de Engenharia de Software
     
