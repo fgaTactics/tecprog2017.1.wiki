@@ -1,15 +1,15 @@
 ![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/Logo.png)
 
-[Home](https://github.com/fgaTactics/tecprog2017.1/wiki)
+<b>[Home](https://github.com/fgaTactics/tecprog2017.1/wiki)</b>
 
-[Game Design Document](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document)
+<b>[Game Design Document](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document)</b>
 
-[Methodology](https://github.com/fgaTactics/tecprog2017.1/wiki/Methodology)
+<b>[Methodology](https://github.com/fgaTactics/tecprog2017.1/wiki/Methodology)</b>
 
-[Repository Policy](https://github.com/fgaTactics/tecprog2017.1/wiki/Repository-Policy)
+<b>[Repository Policy](https://github.com/fgaTactics/tecprog2017.1/wiki/Repository-Policy)</b>
 
-[Stylesheet](https://github.com/fgaTactics/tecprog2017.1/wiki/Stylesheet)
+<b>[Stylesheet](https://github.com/fgaTactics/tecprog2017.1/wiki/Stylesheet)</b>
 
-[Tests](https://github.com/fgaTactics/tecprog2017.1/wiki/Tests)
+<b>[Tests](https://github.com/fgaTactics/tecprog2017.1/wiki/Tests)</b>
 
-[Versions](https://github.com/fgaTactics/tecprog2017.1/wiki/Versions)
+<b>[Versions](https://github.com/fgaTactics/tecprog2017.1/wiki/Versions)</b>
