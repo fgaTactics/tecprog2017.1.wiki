@@ -115,12 +115,13 @@ Each player will choose a unique major course that provides pieces with specific
 - Entusiasta de Arduino: Um verdadeiro mestre das conexões via arduino. Com seus módulos wireless e ataques elétricos esta peça é capaz de atacar qualquer alvo que esteja no alcance de outra peça aliada. Seus ataques tem dano médio (já que depende do range de outras peças), sua vida é média-alta, mas tem mobilidade reduzida pelo peso da sua mochila de equipamentos e a falta de tomadas (vários roteadores e power banks).
 
 ### 6.5 - Descrição das peças de Engenharia de Energia
-- Biogamense: Após uma traumática experiência com uma certa disciplina, este grupo de alunos ficou possuído pelo espírito de Enaisog, que só acredita no bem do meio ambiente e odeia os humanos. Este espírito dá poderes fortes à eles, mas cobra grandes preços. Esta peça ataca de longe, possui ataque alto, baixa defesa, vida média e média mobilidade.
+- Biogamense: After a traumatic experience with a certain discipline, this group of students was possessed by the spirit of Enaisog, who only believes in the good of the environment and hates humans. This spirit gives strong powers to them, but to possess this power one must pay a high price. This piece attacks from afar, has high attack, low defense, average life and medium mobility.
 
-- Estagiária de Itaipu: Após voltar do estágio em Itaipú, essa estudante se deparou com a impossibilidade de se matricular no TCC (graças ao Matrícula Web). Aliando as habilidades adquiridas no estágio à raiva do MW, causa poderosos danos elétricos, além de poder causar um blecaute em todo o time adversário. Esta peça possui a habilidade de causar um blecaute no time adversário (fazendo-o perder uma rodada)*.
-* Essa habilidade só pode ser usada uma vez por partida.
+- Estagiária de Itaipu: After returning from the internship in Itaipú, this student was faced with the impossibility of enrolling in the TCC (thanks to the Matricula Web). Combining the skills acquired at the stage to the rage of MW, it causes powerful electrical damages, in addition to being able to cause a blackout in all the opposing team. This piece has the ability to cause a blackout on the opposing team (Making him lose a round
+)*.
+* This ability can only be used once per match.
 
-- Funcionário da Matriz: Especialista em placas solares e participante ativo do MEJ. uma peça mediana em status, mas pode levantar sua placa solar e fortalecer o time todo com energia extra, dando bônus de ataque, movimento e defesa para todas as peças aliadas.
+- Funcionário da Matriz: Specialist in solar panels and active participant of the MEJ. A medium piece in status, but can raise its solar plate and strengthen the whole team with extra energy, giving attack, movement and defense bonuses for all the allied pieces.
 
 ### 6.6 - Descrição das peças de Engenharia de Software
     
