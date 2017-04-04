@@ -15,7 +15,16 @@ Due to the fact that Sprint 0 was, mostly, documentaring and of short duration, 
 * Focus lack.
 * Comunication failure.
 * No tests.
+
 ### Improvements
+* <b>Activities Efficient Planning:</b> The Scrum Master must be more active to compensate for the absence of the members.
+* <b>Improve communication:</b>
+  * Better use of communication tools.
+  * More frequent meetings.
+  * Google Drive Folder.
+  * Sprints as Milestones on Board.
+* <b>To study Pytest</b>
+
 
 ## Knowlegde Board
 ### Sprint 0
