@@ -11,5 +11,5 @@
 ## PEP8 Installation
 * open command line
 * type: pip install pep8
-* use: pep8 *.py */*.py 
+* use: `pep8 *.py */*.py `
 * optional flags: --show-source --show-pep8
