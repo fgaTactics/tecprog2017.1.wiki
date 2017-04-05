@@ -21,3 +21,6 @@
 ## Sprints 0/1
 * <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprints-0-1-Planning)</b>
 * <b>[Retrospective](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprints-0-1-Retrospective)</b>
+
+## Sprint 2
+* <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-2-Planning)</b>
