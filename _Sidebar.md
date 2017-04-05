@@ -19,5 +19,5 @@
 ***
 # Sprints
 ## Sprints 0/1
-* <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-0-1-Planning)</b>
+* <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprints-0-1-Planning)</b>
 * <b>[Retrospective](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprints-0-1-Retrospective)</b>
