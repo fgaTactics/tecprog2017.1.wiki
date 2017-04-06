@@ -2,19 +2,19 @@
 ![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/Logo.png)
 ***
 # Documentation
-<b>[Home](https://github.com/fgaTactics/tecprog2017.1/wiki)</b>
+* <b>[Home](https://github.com/fgaTactics/tecprog2017.1/wiki)</b>
 
-<b>[Game Design Document](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document)</b>
+* <b>[Game Design Document](https://github.com/fgaTactics/tecprog2017.1/wiki/Game-Design-Document)</b>
 
-<b>[Methodology](https://github.com/fgaTactics/tecprog2017.1/wiki/Methodology)</b>
+* <b>[Methodology](https://github.com/fgaTactics/tecprog2017.1/wiki/Methodology)</b>
 
-<b>[Repository Policy](https://github.com/fgaTactics/tecprog2017.1/wiki/Repository-Policy)</b>
+* <b>[Repository Policy](https://github.com/fgaTactics/tecprog2017.1/wiki/Repository-Policy)</b>
 
-<b>[Stylesheet](https://github.com/fgaTactics/tecprog2017.1/wiki/Stylesheet)</b>
+* <b>[Stylesheet](https://github.com/fgaTactics/tecprog2017.1/wiki/Stylesheet)</b>
 
-<b>[Tests](https://github.com/fgaTactics/tecprog2017.1/wiki/Tests)</b>
+* <b>[Tests](https://github.com/fgaTactics/tecprog2017.1/wiki/Tests)</b>
 
-<b>[Versions](https://github.com/fgaTactics/tecprog2017.1/wiki/Versions)</b>
+* <b>[Versions](https://github.com/fgaTactics/tecprog2017.1/wiki/Versions)</b>
 
 ***
 # Sprints
