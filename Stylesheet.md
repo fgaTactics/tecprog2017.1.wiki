@@ -83,9 +83,18 @@ my_vector = [
 ]
 ```
 
-**1.1.5. A line should break before a binary operator**
+**1.1.5. A line should break after a binary operator**
 
 _Wrong Example:_
+```python
+income = (gross_wages
+          + taxable_interest
+          + (dividends - qualified_dividends)
+          - ira_deduction
+          - student_loan_interest)
+```
+
+_Right Example:_
 ```python
 income = (gross_wages +
           taxable_interest +
@@ -94,14 +103,6 @@ income = (gross_wages +
           student_loan_interest)
 ```
 
-_Right Example:_
-```python
-income = (gross_wages
-          + taxable_interest
-          + (dividends - qualified_dividends)
-          - ira_deduction
-          - student_loan_interest)
-```
 ## 1.2. Blank Lines
 
 **1.2.1. Surround top-level function and class definitions with two blank lines.**
