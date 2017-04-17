@@ -5,7 +5,8 @@
 * They must be easy to understand, short and simple titles.
 * Start with Uppercase letters.
 * Should start with a verb in infinitive form describing what that commit will do. Ex: "Create new home Screen"
-* Commit in pair follow this command line ```git commit --author="Author Name <email@address.com>" -m "Text of Commit"```
+* Commit in pair follow this command line:
+```git commit --author="Author Name <email@address.com>" -m "Text of Commit"```
 
 ## Branches
 We have two important branches, Devel and Master. None of these should be commited directly by the team for any feature.
