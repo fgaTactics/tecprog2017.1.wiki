@@ -106,7 +106,7 @@ Each player will choose a unique major course that provides pieces with specific
 - The Great Welder: This warior never had his indentity reveled because of his welding mask, that has never been removed. Some believe that he use it to hide a big scar caused by an accident with battery acid, others claim that is just because a huge acne problem. This piece has high health and defense, medium attack and medium/low mobility.
 
 
-### 6.4 - Description of Electronic Engineering pieces
+### 6.4 - Description of Eletronic Engineering pieces
 
 - VHDL Programmer: He is a newcomer in the _cerrado_. Excited with the opportunity to learn the techniques of circuit assembly in protoboards, he came across the VHDL black magic, until today even dominated by teachers. After mastering this great challenge, he became capable of use that magic to fire long attacks. This piece has medium attack, defense, health and a low mobility.
 
