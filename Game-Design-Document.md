@@ -114,8 +114,6 @@ Each player will choose a unique major course that provides pieces with specific
 
 - Arduino enthusiast: A real master of Arduino connexions. His wireless modules and electric attacks enables him to attack any enemy that is in the attack range of his allies. This piece has a medium attack (Since it depends on other pieces range), medium/high health, but has a low mobility, due to his heavy backpack full with equipaments.
 
-- Entusiasta de Arduino: Um verdadeiro mestre das conexões via arduino. Com seus módulos wireless e ataques elétricos esta peça é capaz de atacar qualquer alvo que esteja no alcance de outra peça aliada. Seus ataques tem dano médio (já que depende do range de outras peças), sua vida é média-alta, mas tem mobilidade reduzida pelo peso da sua mochila de equipamentos e a falta de tomadas (vários roteadores e power banks).
-
 ### 6.5 - Description of Energy Engineering pieces
 - Biogamense: After a traumatic experience with a certain discipline, this group of students was possessed by the spirit of Enaisoj, who only believes in the good of the environment and hates humans. This spirit gives strong powers to them, but to possess this power one must pay a high price. This piece attacks from afar, has high attack, low defense, average life and medium mobility.
 
