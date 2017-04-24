@@ -26,4 +26,4 @@
 * <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-2-Planning)</b>
 
 ## Sprint 3
-* <b>[Planning]()</b>
+* <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-3-Planning)</b>
