@@ -28,5 +28,7 @@ Due to the fact that Sprint 0 was, mostly, documentaring and of short duration, 
 
 ## Knowlegde Board
 ### Sprint 0
+![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/quadro_conhecimento_0-1.png)
 
 ### Sprint 1
+![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/quadro_conhecimento_2.png)
