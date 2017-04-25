@@ -31,5 +31,5 @@
 * <b>[Retrospective]()</b>
 
 ## Sprint 4
-* <b>[Planning]()</b>
+* <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-3-Planning#sprint-goals)</b>
 * <b>[Retrospective]()</b>
