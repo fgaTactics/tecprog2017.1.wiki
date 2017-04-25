@@ -24,4 +24,4 @@ That was the firts sprint without the two members that left the course, so there
 
 ## Knowlegde Board
 ### Sprint 2
-![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/quadro_conhecimento_2.png)
+![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/quadro_conhecimento_3.png)
