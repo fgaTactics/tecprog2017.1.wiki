@@ -5,8 +5,33 @@
 * They must be easy to understand, short and simple titles.
 * Start with Uppercase letters.
 * Should start with a verb in infinitive form describing what that commit will do. Ex: "Create new home Screen"
-* Commit in pair follow this command line:
-```git commit --author="Author Name <email@address.com>" -m "Text of Commit"```
+* Commit in pair execute the following steps: 
+  * In command line, type ```git commit -s```
+  * When the text editor appears, write the commit message in file's first line.
+  * Under the line containig ```Signed-off-by: [your_username] <[your_email]>```,  
+write ```Signed-off-by: [partner_username] <[partner_email]>```
+  * Save file
+  * And it's done. 
+
+* Example of pairing commit:
+  
+```
+Fix bugs
+
+Signed-off-by: Lucas <lucas465@hotmail.com>
+Signed-off-by: pablodiegoss <pablodiegoss@hotmail.com>
+
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+# No ramo TS_Fix_bugs
+# Your branch is up-to-date with 'origin/master'.
+#
+# Mudanças a serem submetidas:
+#       modified:   main/main.py
+#
+```
+
+
 
 ## Branches
 We have two important branches, Devel and Master. None of these should be commited directly by the team for any feature.
