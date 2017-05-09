@@ -20,4 +20,4 @@ This sprint was focused on the implementation of features related to the pieces 
 
 ## Knowlegde Board
 ### Sprint 4
-![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/quadro_conhecimento_3.png)
+![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/quadro_conhecimento_4.png)
