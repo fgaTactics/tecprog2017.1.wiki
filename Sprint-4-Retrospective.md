@@ -1,4 +1,4 @@
-# Sprints 2 Retrospective
+# Sprints 4 Retrospective
 
 ## Introduction
 This sprint was focused on the implementation of features related to the pieces of the game. In this sprint the first tests were carried out.
