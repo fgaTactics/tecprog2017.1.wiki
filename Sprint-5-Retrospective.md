@@ -1,19 +1,19 @@
 # Sprints 5 Retrospective
 
 ## Introduction
-<b>This sprint was focused on the game functionality, how attack and manager players turns.<b>
+This sprint was focused on the game functionality, how attack and manager players turns.
 
 ## Went Well
-* <b>More quality to programmation techniques.<b>
-* <b>Some sprites are created.<b>
+* More quality to programmation techniques.
+* Some sprites are created.
 
 ## Went Bad
-* <b>Scattered team.<b>
-* <b>Lack of attention to accept pull requests.<b>
+* Scattered team.
+* Lack of attention to accept pull requests.
 
 ### Improvements
-* <b>Greater awareness to programming.<b>
-* <b>Scrum Master should be more attentive to what has been submitted by the group</b>
+* Greater awareness to programming.
+* Scrum Master should be more attentive to what has been submitted by the group
 
 ## Knowlegde Board
 ### Sprint 5

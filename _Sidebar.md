@@ -36,8 +36,7 @@
 
 ## Sprint 5
 * <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-5-Planning)</b>
-*
-<b>[Retrospective](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-5-Retrospective#sprints-5-retrospective)</b>
+* <b>[Retrospective](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-5-Retrospective#sprints-5-retrospective)</b>
 
 ## Sprint 6
 
