@@ -1,4 +1,4 @@
-# Sprints 6 Retrospective
+# Sprint 7 Retrospective
 
 ## Introduction
 Create conditions to really play the game.
