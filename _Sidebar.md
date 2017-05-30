@@ -44,3 +44,4 @@
 
 ## Sprint 7
 * <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprints-7-Planning)</b>
+* <b>[Planning](https://github.com/fgaTactics/tecprog2017.1/wiki/Sprint-7-Retrospective#sprints-7-retrspective)</b>
