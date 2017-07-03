@@ -1,5 +1,5 @@
 # FGA Tactics
-![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/Logo.png)
+![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/logo_text.png)
 ***
 # Documentation
 * <b>[Home](https://github.com/fgaTactics/tecprog2017.1/wiki)</b>
