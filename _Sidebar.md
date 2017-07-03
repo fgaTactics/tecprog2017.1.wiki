@@ -1,4 +1,3 @@
-# FGA Tactics
 ![](https://raw.githubusercontent.com/wiki/fgaTactics/tecprog2017.1/logo_text.png)
 ***
 # Documentation
